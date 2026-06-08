@@ -1,0 +1,25 @@
+Metric,Details
+Top High Cost Routes," Origin Destination  Cost_per_KM
+Chennai     Vellore     6.891464
+Unknown  Coimbatore     6.871228
+Unknown     Unknown     6.862913
+ Trichy     Unknown     6.858355
+Chennai     Unknown     6.852041
+Chennai Tirunelveli     6.848968
+Unknown       Erode     6.845237
+ Trichy       Erode     6.840575
+  Salem     Vellore     6.836781
+ Trichy     Vellore     6.834198"
+Most Inefficient Vehicles,"Vehicle_ID  Fuel_Efficiency
+        V5        14.887523
+        V2        14.930452
+        V1        14.952543
+   Unknown        14.984293
+        V3        15.071599
+        V4        15.077290"
+Peak Delay Hours," Hour  Delay
+    0    0.0
+    1    0.0
+    2    0.0
+    3    0.0
+    4    0.0"

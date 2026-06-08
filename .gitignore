@@ -1,0 +1,4 @@
+﻿datas/etl/invalid_trips.csv
+datas/processed/cleaned_logistics_data.csv
+datas/model/fact_trips.csv
+datas/optimization/simulated_routes.csv
